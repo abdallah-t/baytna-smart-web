@@ -1,0 +1,64 @@
+:root{
+  --blue:#0B3D5C; --teal:#16A6A6; --green:#34C759; --cyan:#5FD0FF; --mint:#7BE8B0; --amber:#FFB020;
+  --ink:#0F1E27; --slate:#5B6B75; --mist:#E6ECF1;
+  --bg:#08161F; --bg2:#06121A; --card:#0d2330;
+  --grad:linear-gradient(135deg,#0B3D5C,#16A6A6);
+  --grad-save:linear-gradient(135deg,#16A6A6,#34C759);
+  --fd:'Sora',sans-serif; --fb:'Inter',sans-serif; --fm:'IBM Plex Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:#E8EEF2;background:var(--bg);overflow-x:hidden}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.02em}
+a{color:inherit}
+
+#scroll-progress{position:fixed;top:0;left:0;height:4px;width:100%;transform:scaleX(0);transform-origin:left;
+  background:var(--grad-save);z-index:100}
+
+.head{max-width:1280px;margin:0 auto;padding:90px 32px 30px;text-align:center}
+.head .kick{font-family:var(--fm);font-size:13px;letter-spacing:.24em;color:var(--teal)}
+.head h1{font-size:clamp(34px,5vw,60px);font-weight:800;margin:14px 0 12px}
+.head h1 .grad{background:var(--grad-save);-webkit-background-clip:text;background-clip:text;color:transparent}
+.head p{color:#9DB0BA;font-size:18px}
+.head .count{font-family:var(--fm);color:var(--mint);margin-top:8px;font-size:13px}
+
+.grid{max-width:1280px;margin:0 auto;padding:24px 32px 60px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.demo{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column}
+.demo header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:13px 15px;border-bottom:1px solid rgba(255,255,255,.06)}
+.demo h3{font-size:15px;color:#fff;font-weight:600}
+.demo .tag{font-family:var(--fm);font-size:10.5px;letter-spacing:.06em;color:var(--teal);
+  border:1px solid rgba(22,166,166,.4);border-radius:20px;padding:2px 8px;white-space:nowrap}
+.stage{position:relative;height:172px;overflow:hidden;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(120% 120% at 50% 20%,rgba(22,166,166,.06),transparent 60%)}
+.demo footer{display:flex;justify-content:space-between;align-items:center;padding:9px 15px;border-top:1px solid rgba(255,255,255,.06)}
+.demo .hint{font-size:12px;color:var(--slate);font-family:var(--fm)}
+.replay{background:rgba(255,255,255,.06);color:#cfe;border:1px solid rgba(255,255,255,.12);border-radius:8px;
+  font-size:12px;padding:5px 10px;cursor:pointer;font-family:var(--fm)}
+.replay:hover{background:rgba(22,166,166,.2)}
+
+/* generic demo bits */
+.box{width:54px;height:54px;border-radius:12px;background:var(--grad-save)}
+.dot{width:18px;height:18px;border-radius:50%;background:var(--teal)}
+.chip{padding:10px 16px;border-radius:30px;background:var(--grad-save);color:#04231a;font-weight:700;font-size:14px}
+.label{position:absolute;left:10px;font-family:var(--fm);font-size:11px;color:#8aa}
+.bigtext{font-family:var(--fd);font-weight:800;font-size:30px}
+.mono{font-family:var(--fm)}
+.stage svg{overflow:visible}
+
+/* scroll demo sections */
+.scroll-wrap{background:var(--bg2);border-top:1px solid rgba(255,255,255,.06);padding:40px 0}
+.scroll-wrap h2{text-align:center;font-size:30px;margin-bottom:8px}
+.scroll-wrap .sub{text-align:center;color:#9DB0BA;margin-bottom:30px}
+.pin-section{height:130vh;position:relative}
+.pin-stage{height:100vh;display:flex;align-items:center;justify-content:center;gap:30px;flex-wrap:wrap}
+.pin-card{width:120px;height:160px;border-radius:16px;background:var(--card);border:1px solid rgba(255,255,255,.1);
+  display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:700;color:var(--teal);font-size:34px}
+.parallax{position:relative;height:60vh;overflow:hidden;border-radius:0}
+.parallax .layer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800}
+.hscroll-track{display:flex;gap:24px;padding:0 40px;width:max-content}
+.hscroll-panel{width:340px;height:220px;border-radius:18px;display:flex;align-items:center;justify-content:center;
+  font-family:var(--fd);font-weight:800;font-size:26px;color:#04231a}
+
+.footer{display:flex;justify-content:space-between;padding:26px 32px;color:#6E8893;font-size:13px;border-top:1px solid rgba(255,255,255,.06);flex-wrap:wrap;gap:10px}

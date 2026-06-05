@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baytna Smart — The app</title>
+<link rel="icon" type="image/svg+xml" href="media/brand/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/app.css?v=8">
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a class="brand" href="index.html" aria-label="Baytna Smart home">
+      <span class="mark-liquid" aria-hidden="true"><canvas class="liquid-cv" data-liquid="mark"></canvas></span>
+      <span class="brand-word"><b>Baytna</b> <em>Smart</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary"><a href="index.html#how">How it works</a><a href="index.html#pricing">Pricing</a><a href="index.html">Home</a></nav>
+    <div class="nav-right">
+      <button id="hapticToggle" class="icon-btn haptic-only" aria-label="Toggle haptic feedback" aria-pressed="true" title="Haptics">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path class="hap-wave" d="M3.5 9v6M20.5 9v6"/></svg>
+      </button>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle dark / light theme" title="Toggle theme">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary nav-cta" href="index.html#contact">Free assessment</a>
+    </div>
+  </div>
+</header>
+
+<section class="appsec">
+  <div class="vbg" data-scene="iotconstellation"></div>
+  <div class="container app-in">
+    <div class="app-copy reveal">
+      <span class="eyebrow">The app</span>
+      <h1 class="h2">One app for the whole home.</h1>
+      <p class="lead">Control every retrofitted device, run one-tap automations, and see exactly what you're saving — in English or Arabic. Tap the tabs to explore.</p>
+      <ul class="ticks">
+        <li>Live energy &amp; savings</li>
+        <li>"Cool before I arrive" geofencing</li>
+        <li>Works offline (local hub)</li>
+      </ul>
+      <a class="btn btn-primary" href="index.html#contact">Get it set up</a>
+    </div>
+
+    <div class="phone-wrap reveal">
+      <div class="phone" id="phone">
+        <div class="notch"></div>
+        <div class="screens" id="screens">
+
+          <!-- DASHBOARD -->
+          <section class="screen is-active" data-screen="home">
+            <div class="s-top"><span class="s-hello">Good evening, Noor</span><span class="s-loc mono">Juffair · 28°C</span></div>
+            <div class="save-card">
+              <span class="mono save-k">SAVED THIS MONTH</span>
+              <div class="save-v"><span class="num" data-count="18.4" data-dec="1">0</span> BHD</div>
+              <span class="save-sub mono">142 kWh · ↓ 22%</span>
+            </div>
+            <div class="dev-grid">
+              <button class="dev on"><i data-ic="ac"></i><b>Living AC</b><span>21°C</span></button>
+              <button class="dev on"><i data-ic="bulb"></i><b>Lights</b><span>On</span></button>
+              <button class="dev"><i data-ic="heat"></i><b>Water heater</b><span>Off</span></button>
+              <button class="dev"><i data-ic="lock"></i><b>Front door</b><span>Locked</span></button>
+            </div>
+            <div class="scene-row"><span class="chip-sc">🌙 Sleep</span><span class="chip-sc">🚪 Away</span><span class="chip-sc">☀️ Morning</span></div>
+          </section>
+
+          <!-- AC -->
+          <section class="screen" data-screen="ac">
+            <div class="s-title">Living room AC</div>
+            <div class="dial-wrap">
+              <svg class="dial" viewBox="0 0 220 220">
+                <circle class="dial-track" cx="110" cy="110" r="92"/>
+                <circle class="dial-fill" cx="110" cy="110" r="92"/>
+              </svg>
+              <div class="dial-center"><span class="dial-temp" id="acTemp">21</span><span class="dial-unit">°C · Cool</span></div>
+            </div>
+            <div class="temp-ctl"><button id="tDown" aria-label="cooler">−</button><span class="mono">set temperature</span><button id="tUp" aria-label="warmer">+</button></div>
+            <div class="mode-row"><span class="mode is-on">Cool</span><span class="mode">Heat</span><span class="mode">Dry</span><span class="mode">Fan</span></div>
+            <button class="btn btn-primary full geo">Cool before I arrive</button>
+          </section>
+
+          <!-- ENERGY -->
+          <section class="screen" data-screen="energy">
+            <div class="s-title">Energy</div>
+            <div class="save-card alt">
+              <span class="mono save-k">THIS MONTH</span>
+              <div class="save-v"><span class="num" data-count="142">0</span> kWh</div>
+              <span class="save-sub mono">≈ 28 BHD · 22% less than last month</span>
+            </div>
+            <div class="echart" id="echart" aria-hidden="true"></div>
+            <div class="ebreak">
+              <div><span>AC</span><b>58%</b></div><div><span>Water heater</span><b>21%</b></div>
+              <div><span>Lights</span><b>9%</b></div><div><span>Other</span><b>12%</b></div>
+            </div>
+          </section>
+
+          <!-- AUTOMATIONS -->
+          <section class="screen" data-screen="auto">
+            <div class="s-title">Automations</div>
+            <div class="auto-list">
+              <div class="auto on"><div><b>AC off when everyone leaves</b><span class="mono">geofence</span></div><span class="sw"></span></div>
+              <div class="auto on"><div><b>Geyser on 30 min before wake-up</b><span class="mono">06:30 daily</span></div><span class="sw"></span></div>
+              <div class="auto"><div><b>Summer peak-saver</b><span class="mono">12:00–16:00</span></div><span class="sw"></span></div>
+              <div class="auto on"><div><b>Goodnight scene</b><span class="mono">23:00 daily</span></div><span class="sw"></span></div>
+            </div>
+          </section>
+
+        </div>
+        <!-- TABS -->
+        <nav class="tabs" id="tabs" aria-label="App sections">
+          <button class="tab is-active" data-go="home" aria-label="Home"><i data-ic="home"></i><span>Home</span></button>
+          <button class="tab" data-go="ac" aria-label="AC"><i data-ic="ac"></i><span>AC</span></button>
+          <button class="tab" data-go="energy" aria-label="Energy"><i data-ic="bolt"></i><span>Energy</span></button>
+          <button class="tab" data-go="auto" aria-label="Automations"><i data-ic="auto"></i><span>Auto</span></button>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-in">
+    <div class="foot-brand"><svg class="mark" viewBox="0 0 120 100" aria-hidden="true"><path class="m-roof" d="M16,56 L52,26 L88,56"/><path class="m-body" d="M27,56 L27,82 L77,82 L77,56"/><path class="m-arrow" d="M30,73 L46,61 L56,67 L74,43"/><path class="m-head" d="M64,43 L74,43 L74,53"/><path class="m-leaf" d="M74,43 q9,-11 2,-20 q-11,7 -2,20 Z"/></svg><span class="brand-word"><b>Baytna</b> <em>Smart</em></span></div>
+    <nav class="foot-links"><a href="index.html">Home</a><a href="index.html#pricing">Pricing</a><a href="showroom.html">Motion lab</a></nav>
+    <div class="foot-meta mono">Smarter home, lower bills.</div>
+  </div>
+</footer>
+
+<script src="vendor/gsap/gsap.min.js"></script>
+<script src="vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="js/theme.js?v=8"></script>
+<script src="js/liquid.js?v=8"></script>
+<script src="js/haptics.js?v=8"></script>
+<script src="js/app-demo.js?v=8"></script>
+</body>
+</html>

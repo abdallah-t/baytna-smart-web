@@ -1,0 +1,8 @@
+# OS / editor
+.DS_Store
+*.log
+Thumbs.db
+
+# deps / build (this is a zero-build static site — GSAP is vendored)
+node_modules/
+.vercel/

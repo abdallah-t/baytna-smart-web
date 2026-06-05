@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baytna Smart — Smarter home, lower bills.</title>
+<meta name="description" content="Make your existing home smart without rewiring — and cut your electricity bill. Affordable, renter-friendly retrofit smart home in Bahrain.">
+<meta property="og:title" content="Baytna Smart — Smarter home, lower bills.">
+<meta property="og:description" content="Affordable retrofit smart home for Bahrain. Lower your EWA bill, keep your devices.">
+<meta property="og:image" content="media/img/og.png">
+<link rel="icon" type="image/svg+xml" href="media/brand/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css?v=8">
+<link rel="stylesheet" href="css/site.css?v=8">
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- ░░ NAV ░░ -->
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a class="brand" href="#top" aria-label="Baytna Smart home">
+      <span class="mark-liquid" aria-hidden="true"><canvas class="liquid-cv" data-liquid="mark"></canvas></span>
+      <span class="brand-word"><b>Baytna</b> <em>Smart</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#hardware">Hardware</a>
+      <a href="#savings">Savings</a>
+      <a href="#pricing">Pricing</a>
+      <a href="app.html">App</a>
+    </nav>
+    <div class="nav-right">
+      <button id="hapticToggle" class="icon-btn haptic-only" aria-label="Toggle haptic feedback" aria-pressed="true" title="Haptics">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path class="hap-wave" d="M3.5 9v6M20.5 9v6"/></svg>
+      </button>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle dark / light theme" title="Toggle theme">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1 12h3M20 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="btn btn-primary nav-cta" href="#contact">Free assessment</a>
+    </div>
+  </div>
+</header>
+
+<!-- ░░ HERO ░░ -->
+<section id="top" class="hero">
+  <div class="vbg" data-scene="smartflowfield"></div>
+  <div class="container hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">Retrofit smart home · Bahrain</span>
+      <h1 class="headline">
+        <span class="ln-wrap"><span class="ln">Smarter home,</span></span>
+        <span class="ln-wrap"><span class="ln grad-text">lower bills.</span></span>
+      </h1>
+      <p class="sub lead">Make your existing home smart — without replacing devices or rewiring — and cut your electricity bill. Removable, renter-friendly, set up for you.</p>
+      <div class="hero-btns reveal">
+        <a class="btn btn-primary" href="#contact">Book a free assessment</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="num" data-count="22">0</span><span class="suf">%</span><label>avg. bill cut</label></div>
+        <div class="stat"><span class="num" data-count="65">0</span><span class="suf"> BHD</span><label>from, installed</label></div>
+        <div class="stat"><span class="num" data-count="40">0</span><span class="suf">+</span><label>devices supported</label></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-liquid">
+        <canvas class="liquid-cv" data-liquid="hero" aria-label="Baytna Smart liquid-metal logo"></canvas>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue mono">scroll ↓</div>
+</section>
+
+<!-- ░░ TRUST STRIP ░░ -->
+<section class="trust">
+  <div class="container">
+    <p class="trust-label mono">WORKS WITH THE HARDWARE YOU ALREADY TRUST</p>
+    <div class="marquee" id="marquee"><div class="marquee-row" id="mrow">
+      <span>Tuya</span><span>Zigbee</span><span>SwitchBot</span><span>Home&nbsp;Assistant</span><span>Shelly</span><span>Aqara</span><span>Alexa</span><span>Google&nbsp;Home</span><span>Apple&nbsp;Siri</span><span>Broadlink</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- ░░ HOW IT WORKS ░░ -->
+<section id="how" class="section">
+  <div class="vbg" data-scene="waveinterference"></div>
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2">Four steps. Done for you.</h2>
+      <p class="lead center">No DIY, no rewiring. We handle the hardware, the network, and the savings.</p>
+    </div>
+    <div class="steps">
+      <article class="step card reveal"><div class="step-ic">01</div><h3>Survey</h3><p class="muted">A free home assessment — what devices you have, and how much you can save.</p></article>
+      <article class="step card reveal"><div class="step-ic">02</div><h3>Install</h3><p class="muted">We fit small retrofit modules to your ACs, lights, water heater and plugs.</p></article>
+      <article class="step card reveal"><div class="step-ic">03</div><h3>Configure</h3><p class="muted">We set up the local hub, the app, and energy-saving automations.</p></article>
+      <article class="step card reveal"><div class="step-ic">04</div><h3>Save</h3><p class="muted">Watch your bill drop — and control everything from one simple app.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ HARDWARE SHOWCASE ░░ -->
+<section id="hardware" class="section">
+  <div class="vbg" data-scene="truchetflow"></div>
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">The hardware</span>
+      <h2 class="h2">Small modules. Big upgrade.</h2>
+      <p class="lead center">Proven, affordable retrofit parts — installed and configured by us. No appliance replacement.</p>
+    </div>
+    <div class="bento">
+      <article class="hw hw-lg reveal"><img loading="lazy" src="media/img/hw/irhub.jpg" alt="Infrared smart-home hub for air conditioners"><div class="hw-cap"><h3>Smart AC hub</h3><p class="muted">Turns any AC smart — schedule &amp; geofence cooling.</p></div></article>
+      <article class="hw reveal"><img loading="lazy" src="media/img/hw/relay.jpg" alt="Zigbee no-neutral relay module"><div class="hw-cap"><h4>Light switch relay</h4><p class="muted">No neutral needed.</p></div></article>
+      <article class="hw reveal"><img loading="lazy" src="media/img/hw/plug.jpg" alt="Smart plug with energy monitoring"><div class="hw-cap"><h4>Metering plug</h4><p class="muted">See what each device costs.</p></div></article>
+      <article class="hw reveal"><img loading="lazy" src="media/img/hw/sensor.jpg" alt="Temperature and humidity sensor"><div class="hw-cap"><h4>Climate sensor</h4><p class="muted">Comfort + accuracy.</p></div></article>
+      <article class="hw reveal"><img loading="lazy" src="media/img/hw/meter.jpg" alt="Whole-home energy meter"><div class="hw-cap"><h4>Energy meter</h4><p class="muted">Whole-home, non-invasive.</p></div></article>
+      <article class="hw reveal"><img loading="lazy" src="media/img/hw/motion.jpg" alt="Motion / occupancy sensor"><div class="hw-cap"><h4>Motion sensor</h4><p class="muted">Stop cooling empty rooms.</p></div></article>
+      <article class="hw reveal"><img loading="lazy" src="media/img/hw/lock.jpg" alt="Retrofit smart lock"><div class="hw-cap"><h4>Smart lock</h4><p class="muted">Keyless, over your deadbolt.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ SAVINGS CALCULATOR ░░ -->
+<section id="savings" class="section">
+  <div class="vbg" data-scene="energyparticles"></div>
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Savings calculator</span>
+      <h2 class="h2">See what you could save.</h2>
+    </div>
+    <div class="calc card reveal">
+      <div class="calc-controls">
+        <label class="ctl">
+          <span>Home size <b id="sizeLabel">2 bedroom</b></span>
+          <input id="size" type="range" min="1" max="4" value="2" step="1" aria-label="Home size">
+        </label>
+        <label class="ctl">
+          <span>Air conditioners <b id="acLabel">3</b></span>
+          <input id="acs" type="range" min="1" max="8" value="3" step="1" aria-label="Number of air conditioners">
+        </label>
+        <label class="ctl">
+          <span>Monthly EWA bill <b id="billLabel">120 BHD</b></span>
+          <input id="bill" type="range" min="40" max="400" value="120" step="10" aria-label="Monthly electricity bill">
+        </label>
+      </div>
+      <div class="calc-result">
+        <span class="mono muted">ESTIMATED MONTHLY SAVING</span>
+        <div class="calc-big"><span class="num" id="saveNum">0</span> <span class="unit">BHD</span></div>
+        <div class="calc-bars" id="calcBars" aria-hidden="true"></div>
+        <p class="muted calc-note">Illustrative estimate based on smarter AC &amp; water-heater scheduling. Real savings shown live in the app.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ PRICING ░░ -->
+<section id="pricing" class="section">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Packages</span>
+      <h2 class="h2">Affordable, transparent pricing.</h2>
+      <div class="seg" role="tablist" aria-label="Price view">
+        <button class="seg-btn is-active" data-mode="oneoff" role="tab">Install fee</button>
+        <button class="seg-btn" data-mode="monthly" role="tab">Monthly</button>
+        <span class="seg-pill" id="segPill"></span>
+      </div>
+    </div>
+    <div class="plans">
+      <article class="plan card reveal">
+        <h3>Starter</h3><p class="plan-for muted">Renters · single room</p>
+        <div class="price"><span class="cur">BHD</span><span class="amt" data-oneoff="65" data-monthly="3">65</span><span class="per" data-oneoff="one-time" data-monthly="/ month">one-time</span></div>
+        <ul class="feat"><li>AC smart-control hub</li><li>2 metering plugs</li><li>App + setup</li><li>WhatsApp support</li></ul>
+        <a class="btn btn-ghost full" href="#contact">Choose Starter</a>
+      </article>
+      <article class="plan card featured reveal">
+        <span class="badge">Most popular</span>
+        <h3>Comfort</h3><p class="plan-for muted">Apartments</p>
+        <div class="price"><span class="cur">BHD</span><span class="amt" data-oneoff="195" data-monthly="5">195</span><span class="per" data-oneoff="one-time" data-monthly="/ month">one-time</span></div>
+        <ul class="feat"><li>Everything in Starter</li><li>Smart lights (3–5)</li><li>Motion + door sensors</li><li>Voice + automations</li></ul>
+        <a class="btn btn-primary full" href="#contact">Choose Comfort</a>
+      </article>
+      <article class="plan card reveal">
+        <h3>Saver+</h3><p class="plan-for muted">Villas · owners</p>
+        <div class="price"><span class="cur">BHD</span><span class="amt" data-oneoff="520" data-monthly="9">520</span><span class="per" data-oneoff="one-time" data-monthly="/ month">one-time</span></div>
+        <ul class="feat"><li>Everything in Comfort</li><li>Water-heater control</li><li>Whole-home energy meter</li><li>Smart lock + savings reports</li></ul>
+        <a class="btn btn-ghost full" href="#contact">Choose Saver+</a>
+      </article>
+    </div>
+    <p class="center muted price-foot">All plans include installation, the app, and a small monthly maintenance fee (remote monitoring, support, updates &amp; energy reports).</p>
+  </div>
+</section>
+
+<!-- ░░ FOR RENTERS ░░ -->
+<section id="renters" class="section">
+  <div class="vbg" data-scene="leafdrift"></div>
+  <div class="container renters-in">
+    <div class="renters-copy reveal">
+      <span class="eyebrow">Built for renters</span>
+      <h2 class="h2">Take it with you.</h2>
+      <p class="lead">No rewiring. No landlord permission. Our retrofit gear is removable — uninstall it in an hour and reinstall it in your next home.</p>
+      <ul class="ticks">
+        <li>Nothing drilled or replaced</li>
+        <li>Works with your existing AC, lights &amp; locks</li>
+        <li>Moves with you, lease after lease</li>
+      </ul>
+      <a class="btn btn-primary" href="#contact">Get the renter kit</a>
+    </div>
+    <div class="renters-visual reveal">
+      <img id="lifestyle" loading="lazy" src="media/img/hero-dark.png" alt="Smart-home app controlling an air conditioner in a modern Bahrain apartment">
+    </div>
+  </div>
+</section>
+
+<!-- ░░ TESTIMONIALS ░░ -->
+<section class="section">
+  <div class="vbg" data-scene="iotconstellation"></div>
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Loved by households</span>
+      <h2 class="h2">Real homes, lower bills.</h2>
+      <p class="lead center">Placeholder quotes — swap with your pilot customers.</p>
+    </div>
+    <div class="quotes" id="quotes">
+      <figure class="quote card reveal"><div class="stars">★★★★★</div><blockquote>"My EWA bill dropped noticeably the first month. The AC turning off when we leave is magic."</blockquote><figcaption><span class="av">NA</span><div><b>Noor A.</b><span class="muted">Apartment · Juffair</span></div></figcaption></figure>
+      <figure class="quote card reveal"><div class="stars">★★★★★</div><blockquote>"I rent, so I never thought I could have a smart home. They installed it in a morning — and I'll take it when I move."</blockquote><figcaption><span class="av">JR</span><div><b>James R.</b><span class="muted">Renter · Seef</span></div></figcaption></figure>
+      <figure class="quote card reveal"><div class="stars">★★★★★</div><blockquote>"One app for the whole villa. The monthly savings report actually shows the difference."</blockquote><figcaption><span class="av">HK</span><div><b>Huda K.</b><span class="muted">Villa · Riffa</span></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ FAQ ░░ -->
+<section id="faq" class="section">
+  <div class="container faq-in">
+    <div class="sec-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="h2">Good questions.</h2>
+    </div>
+    <div class="faq" id="faqList">
+      <details class="qa reveal"><summary>Will this work if I'm renting?<i></i></summary><div class="qa-body"><p>Yes — that's the point. Everything is removable and needs no rewiring or landlord permission. You take it with you when you move.</p></div></details>
+      <details class="qa reveal"><summary>Do I need to replace my AC or appliances?<i></i></summary><div class="qa-body"><p>No. We add small modules that make your <em>existing</em> devices smart — an IR hub for the AC, a relay behind the switch, smart plugs, and sensors.</p></div></details>
+      <details class="qa reveal"><summary>How does it actually lower my bill?<i></i></summary><div class="qa-body"><p>Mostly by scheduling and automating the biggest energy users — cooling empty rooms less and heating water only before you need it — and showing you exactly where the energy goes.</p></div></details>
+      <details class="qa reveal"><summary>What's the monthly fee for?<i></i></summary><div class="qa-body"><p>Remote monitoring, support, automation &amp; firmware updates, warranty, and your monthly energy-savings report. The underlying software is free and open-source — you pay for managed reliability and savings.</p></div></details>
+      <details class="qa reveal"><summary>Does it keep working if the internet goes down?<i></i></summary><div class="qa-body"><p>Yes. Control runs locally on the hub in your home, so lights, AC and automations keep working offline.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ CTA / CONTACT ░░ -->
+<section id="contact" class="section cta">
+  <div class="vbg" data-scene="smartglyphrain"></div>
+  <div class="container cta-in">
+    <div class="cta-copy reveal">
+      <h2 class="h2">Ready for a smarter, cheaper home?</h2>
+      <p class="lead">Book a free home assessment. We'll tell you what you can save — no obligation.</p>
+      <div class="cta-direct">
+        <a class="btn btn-ghost" href="https://wa.me/97300000000" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn btn-ghost" href="mailto:hello@baytna.bh">hello@baytna.bh</a>
+      </div>
+    </div>
+    <form class="cta-form card reveal" id="leadForm" novalidate>
+      <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Your name"></div>
+      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+973 ..."></div>
+      <div class="field"><label for="f-type">Home</label>
+        <select id="f-type" name="type"><option>Apartment (renter)</option><option>Apartment (owner)</option><option>Villa</option><option>Other</option></select>
+      </div>
+      <button class="btn btn-primary full" type="submit">Request my free assessment</button>
+      <p class="form-note muted">Demo only — this form doesn't send anywhere yet.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer">
+  <div class="container footer-in">
+    <div class="foot-brand">
+      <svg class="mark" viewBox="0 0 120 100" aria-hidden="true">
+        <path class="m-roof" d="M16,56 L52,26 L88,56"/><path class="m-body" d="M27,56 L27,82 L77,82 L77,56"/>
+        <path class="m-arrow" d="M30,73 L46,61 L56,67 L74,43"/><path class="m-head" d="M64,43 L74,43 L74,53"/>
+        <path class="m-leaf" d="M74,43 q9,-11 2,-20 q-11,7 -2,20 Z"/>
+      </svg>
+      <span class="brand-word"><b>Baytna</b> <em>Smart</em></span>
+    </div>
+    <nav class="foot-links"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="app.html">App demo</a><a href="showroom.html">Motion lab</a></nav>
+    <div class="foot-meta mono">Smarter home, lower bills. · Bahrain</div>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- GSAP + plugins (installed locally) -->
+<script src="vendor/gsap/gsap.min.js"></script>
+<script src="vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="vendor/gsap/ScrollToPlugin.min.js"></script>
+<script src="vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="vendor/gsap/SplitText.min.js"></script>
+<script src="vendor/gsap/Flip.min.js"></script>
+<script src="js/theme.js?v=8"></script>
+<script src="js/liquid.js?v=8"></script>
+<script src="js/haptics.js?v=8"></script>
+<script src="js/site.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSAP Showroom — Baytna Smart</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="showroom.css">
+</head>
+<body>
+<div id="scroll-progress"></div>
+
+<header class="head">
+  <div class="kick">GSAP SHOWROOM · BAYTNA SMART</div>
+  <h1>Every kind of <span class="grad">motion</span>.</h1>
+  <p>A playground of GSAP techniques — tweens, eases, timelines, SVG, text, physics, scroll &amp; more.</p>
+  <div class="count" id="demo-count"></div>
+</header>
+
+<main class="grid" id="grid"><!-- demo cards injected by showroom.js --></main>
+
+<!-- ░░ ScrollTrigger: pinned ░░ -->
+<section class="scroll-wrap">
+  <h2>ScrollTrigger · Pin + Scrub</h2>
+  <p class="sub">This panel pins while you scroll; the cards animate to scroll progress.</p>
+  <div class="pin-section" id="pinSection">
+    <div class="pin-stage" id="pinStage">
+      <div class="pin-card">01</div><div class="pin-card">02</div>
+      <div class="pin-card">03</div><div class="pin-card">04</div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ ScrollTrigger: parallax ░░ -->
+<section class="scroll-wrap">
+  <h2>ScrollTrigger · Parallax layers</h2>
+  <p class="sub">Layers move at different speeds as you scroll past.</p>
+  <div class="parallax" id="parallax">
+    <div class="layer" data-speed="-120" style="font-size:120px;color:rgba(22,166,166,.18)">BAYTNA</div>
+    <div class="layer" data-speed="80" style="font-size:64px;color:rgba(52,199,89,.25)">smarter home</div>
+    <div class="layer" data-speed="-40" style="font-size:34px;color:#E8EEF2">lower bills.</div>
+  </div>
+</section>
+
+<!-- ░░ ScrollTrigger: horizontal ░░ -->
+<section class="scroll-wrap">
+  <h2>ScrollTrigger · Horizontal scroll</h2>
+  <p class="sub">Vertical scrolling drives a horizontal track (pinned).</p>
+  <div id="hscroll" style="overflow:hidden">
+    <div class="hscroll-track" id="hscrollTrack">
+      <div class="hscroll-panel" style="background:var(--grad)">Survey</div>
+      <div class="hscroll-panel" style="background:var(--grad-save)">Install</div>
+      <div class="hscroll-panel" style="background:linear-gradient(135deg,#34C759,#7BE8B0)">Configure</div>
+      <div class="hscroll-panel" style="background:linear-gradient(135deg,#0B3D5C,#5FD0FF)">Save</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>Baytna Smart — GSAP showroom (not the final site)</span>
+  <span class="mono" id="ver">GSAP</span>
+</footer>
+
+<!-- GSAP core + the full plugin suite (all free) -->
+<script src="vendor/gsap/gsap.min.js"></script>
+<script src="vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="vendor/gsap/ScrollToPlugin.min.js"></script>
+<script src="vendor/gsap/DrawSVGPlugin.min.js"></script>
+<script src="vendor/gsap/MotionPathPlugin.min.js"></script>
+<script src="vendor/gsap/MorphSVGPlugin.min.js"></script>
+<script src="vendor/gsap/SplitText.min.js"></script>
+<script src="vendor/gsap/ScrambleTextPlugin.min.js"></script>
+<script src="vendor/gsap/TextPlugin.min.js"></script>
+<script src="vendor/gsap/Flip.min.js"></script>
+<script src="vendor/gsap/Draggable.min.js"></script>
+<script src="vendor/gsap/InertiaPlugin.min.js"></script>
+<script src="vendor/gsap/Observer.min.js"></script>
+<script src="vendor/gsap/Physics2DPlugin.min.js"></script>
+<script src="vendor/gsap/CustomEase.min.js"></script>
+<script src="vendor/gsap/CustomWiggle.min.js"></script>
+<script src="vendor/gsap/CustomBounce.min.js"></script>
+<script src="vendor/gsap/EasePack.min.js"></script>
+<script src="showroom.js"></script>
+</body>
+</html>
